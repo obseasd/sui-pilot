@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a1628"/>
+      <stop offset="100%" style="stop-color:#1a2744"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00e676"/>
+      <stop offset="100%" style="stop-color:#00c853"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffd54f"/>
+      <stop offset="100%" style="stop-color:#ff8f00"/>
+    </linearGradient>
+    <linearGradient id="sui" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4fc3f7"/>
+      <stop offset="100%" style="stop-color:#0288d1"/>
+    </linearGradient>
+  </defs>
+  <!-- Background circle -->
+  <circle cx="256" cy="256" r="250" fill="url(#bg2)" stroke="#00e676" stroke-width="3"/>
+  <!-- Infinity symbol (the infinite money glitch) -->
+  <g transform="translate(256, 220)" fill="none" stroke="url(#glow)" stroke-width="5" opacity="0.8">
+    <path d="M-80 0 C-80 -45 -30 -45 0 0 C30 45 80 45 80 0 C80 -45 30 -45 0 0 C-30 45 -80 45 -80 0Z"/>
+  </g>
+  <!-- Inner infinity (thinner) -->
+  <g transform="translate(256, 220)" fill="none" stroke="#00e676" stroke-width="2" opacity="0.3">
+    <path d="M-60 0 C-60 -35 -20 -35 0 0 C20 35 60 35 60 0 C60 -35 20 -35 0 0 C-20 35 -60 35 -60 0Z"/>
+  </g>
+  <!-- Dollar/SUI coin in center of infinity -->
+  <circle cx="256" cy="220" r="22" fill="url(#gold)" opacity="0.9"/>
+  <text x="256" y="228" text-anchor="middle" font-family="Arial" font-weight="bold" font-size="22" fill="#0a1628">S</text>
+  <!-- Circular arrows (autonomous loop) -->
+  <g stroke="url(#sui)" stroke-width="2.5" fill="none" opacity="0.5">
+    <path d="M256 120 A100 100 0 0 1 356 220" />
+    <polygon points="356,220 348,208 362,212" fill="#4fc3f7"/>
+    <path d="M256 320 A100 100 0 0 1 156 220" />
+    <polygon points="156,220 164,232 150,228" fill="#4fc3f7"/>
+  </g>
+  <!-- System icons (files, gears) -->
+  <!-- File icon -->
+  <g transform="translate(170, 290)" opacity="0.4">
+    <rect x="0" y="0" width="24" height="30" rx="2" fill="none" stroke="#4fc3f7" stroke-width="2"/>
+    <path d="M16 0 L24 8" stroke="#4fc3f7" stroke-width="2" fill="none"/>
+    <line x1="5" y1="14" x2="19" y2="14" stroke="#4fc3f7" stroke-width="1.5"/>
+    <line x1="5" y1="20" x2="15" y2="20" stroke="#4fc3f7" stroke-width="1.5"/>
+  </g>
+  <!-- Gear icon -->
+  <g transform="translate(318, 290)" opacity="0.4">
+    <circle cx="12" cy="12" r="6" fill="none" stroke="#00e676" stroke-width="2"/>
+    <g stroke="#00e676" stroke-width="2">
+      <line x1="12" y1="0" x2="12" y2="4"/>
+      <line x1="12" y1="20" x2="12" y2="24"/>
+      <line x1="0" y1="12" x2="4" y2="12"/>
+      <line x1="20" y1="12" x2="24" y2="12"/>
+    </g>
+  </g>
+  <!-- Chart bars (P&L) -->
+  <g transform="translate(230, 280)" opacity="0.35">
+    <rect x="0" y="20" width="8" height="15" fill="#00e676" rx="1"/>
+    <rect x="12" y="12" width="8" height="23" fill="#00e676" rx="1"/>
+    <rect x="24" y="5" width="8" height="30" fill="#00e676" rx="1"/>
+    <rect x="36" y="0" width="8" height="35" fill="#4fc3f7" rx="1"/>
+  </g>
+  <!-- Sparkle particles -->
+  <g fill="#00e676" opacity="0.3">
+    <circle cx="180" cy="160" r="2"/>
+    <circle cx="330" cy="170" r="2.5"/>
+    <circle cx="200" cy="350" r="1.5"/>
+    <circle cx="320" cy="340" r="2"/>
+    <circle cx="150" cy="240" r="1.5"/>
+    <circle cx="360" cy="250" r="2"/>
+  </g>
+  <!-- Text: SuiPilot -->
+  <text x="256" y="410" text-anchor="middle" font-family="Arial, Helvetica, sans-serif"
+        font-weight="bold" font-size="38" fill="#ffffff" letter-spacing="2">
+    SUI<tspan fill="#00e676">PILOT</tspan>
+  </text>
+  <!-- Subtitle -->
+  <text x="256" y="440" text-anchor="middle" font-family="Arial, Helvetica, sans-serif"
+        font-size="14" fill="#00e676" opacity="0.7" letter-spacing="4">
+    INFINITE MONEY GLITCH
+  </text>
+</svg>

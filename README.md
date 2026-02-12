@@ -58,6 +58,12 @@ python demo.py --address 0xYOUR_ADDRESS
 python demo.py --cleanup --scan-dir "C:\Users\you\Downloads"
 ```
 
+## Deployed Contract (Sui Testnet)
+
+**Package ID**: `0xe3b4ef0f0c31c73e3af8353a3ab223148a8481b12e38345b3d33373e6cd915e1`
+
+[View on Sui Explorer](https://suiscan.xyz/testnet/object/0xe3b4ef0f0c31c73e3af8353a3ab223148a8481b12e38345b3d33373e6cd915e1)
+
 ## The Infinite Money Glitch
 
 The agent tracks every cost and revenue:

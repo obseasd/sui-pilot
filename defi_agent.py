@@ -21,6 +21,9 @@ log = logging.getLogger("suipilot.defi")
 SUI_TESTNET_RPC = "https://fullnode.testnet.sui.io:443"
 SUI_MAINNET_RPC = "https://fullnode.mainnet.sui.io:443"
 
+# Deployed contract address (Sui Testnet)
+SUIPILOT_PACKAGE_ID = "0xe3b4ef0f0c31c73e3af8353a3ab223148a8481b12e38345b3d33373e6cd915e1"
+
 # Well-known Sui token types
 SUI_COIN = "0x2::sui::SUI"
 USDC_COIN = "0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC"
